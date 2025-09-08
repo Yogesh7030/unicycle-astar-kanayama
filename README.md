@@ -222,10 +222,13 @@ G=\frac{\partial f}{\partial u}=
 \end{bmatrix}.
 $$
 
-* Covariance propagation (control noise \(Q_u\) in \((v,\omega)\)):
+$$
+\text{Covariance propagation (control noise } Q_u \text{ in } (v,\omega)\text{): }\;
+P^{+}=F\,P\,F^{\top}+G\,Q_u\,G^{\top}
+$$
 
 $$
-P^+ = F\,P\,F^\top + G\,Q_u\,G^\top
+\text{with feedforward }(v_r,\omega_r)
 $$
 
 ---
