@@ -116,8 +116,8 @@ Fill in all **grid cells** along each segment using **Bresenham’s line algorit
 * **Headings** along dense **world** points $p_i=(x_i,y_i)$:
 
 $$
-\theta_i = \operatorname{atan2}(y_{i+1}-y_i,\; x_{i+1}-x_i),
-\qquad \theta_{N-1}=\theta_{N-2}
+\theta_i = \mathrm{atan2}\!\left(y_{i+1}-y_i,\, x_{i+1}-x_i\right),\quad
+\theta_{N-1}=\theta_{N-2}
 $$
 
 Unwrap angles to avoid jumps.
