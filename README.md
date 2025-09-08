@@ -222,7 +222,7 @@ G=\frac{\partial f}{\partial u}=
 \end{bmatrix}.
 $$
 
-* Covariance propagation (control noise $Q_u$ in $(v,\omega)$):
+* Covariance propagation (control noise \(Q_u\) in \((v,\omega)\)):
 
 $$
 P^+ = F\,P\,F^\top + G\,Q_u\,G^\top
