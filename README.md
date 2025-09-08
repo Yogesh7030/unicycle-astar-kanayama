@@ -9,7 +9,7 @@
   * [4) Prune Collinear Vertices](#4-prune-collinear-vertices)
   * [5) Densify (Bresenham)](#5-densify-bresenham)
   * [6) Reference Headings, Curvature, Speeds](#6-reference-headings-curvature-speeds)
-  * [7) Kanayama Mid-Level Controller](#7-kanayama-midlevel-controller)
+  * [7) Kanayama Mid-Level Controller](#7-Kanayama-midlevel-controller)
   * [8) Unicycle Kinematics + EKF (Prediction)](#8-unicycle-kinematics--ekf-prediction)
 
 ---
