@@ -50,11 +50,7 @@ $$
 
 * Inflate obstacles by the robot radius $R$ (Minkowski sum). In grid cells:
 
-st.markdown(r"""
-$$
-\text{cell\_radius} = \left\lceil \frac{R}{r} \right\rceil
-$$
-""")
+st.latex(r"\text{cell\_radius} = \left\lceil \frac{R}{r} \right\rceil")
 
 * Practically: binary dilation with a circular structuring element of `cell_radius`.
 
