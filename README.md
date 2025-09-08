@@ -1,4 +1,4 @@
-## 1) Grid and Coordinates
+1) Grid and Coordinates
 
 * Occupancy values: **0 = free**, **1 = obstacle**, **–1 = unknown**.
 * Grid resolution $r$ \[m/cell], grid size $H \times W$ cells.
