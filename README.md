@@ -175,7 +175,7 @@ e_\theta &= \mathrm{wrap}\!\left(\theta_r-\theta\right)
 $$
 
 
-**Control law** :
+**Control law** (with feedforward \((v_r,\omega_r)\)):
 
 $$
 \begin{aligned}
