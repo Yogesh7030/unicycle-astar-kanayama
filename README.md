@@ -176,9 +176,6 @@ $$
 
 
 **Control law**: 
-$$
-\text{with feedforward }(v_r,\omega_r)
-$$
 
 $$
 \begin{aligned}
