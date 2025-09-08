@@ -11,7 +11,7 @@
   * [6) Reference Headings, Curvature, Speeds](#6-reference-headings-curvature-speeds)
   * [7) Kanayama Mid-Level Controller](#7-kanayama-midlevel-controller)
   * [8) Unicycle Kinematics + EKF (Prediction)](#8-unicycle-kinematics--ekf-prediction)
-* 
+
 ---
 
 ## Setup
@@ -175,7 +175,7 @@ e_\theta &= \mathrm{wrap}\!\left(\theta_r-\theta\right)
 $$
 
 
-**Control law** (with feedforward \((v_r,\omega_r)\)):
+**Control law** $$ \text{with feedforward }(v_r,\omega_r) $$:
 
 $$
 \begin{aligned}
