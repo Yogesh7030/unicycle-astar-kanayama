@@ -30,7 +30,7 @@ pip install -r requirements.txt
 
 ## Pipeline
 
-###1) Grid and Coordinates
+### 1) Grid and Coordinates
 
 * Occupancy values: **0 = free**, **1 = obstacle**, **–1 = unknown**.
 * Grid resolution $r$ \[m/cell], grid size $H \times W$ cells.
@@ -50,9 +50,9 @@ $$
 
 * Inflate obstacles by the robot radius $R$ (Minkowski sum). In grid cells:
 
-$$
-\text{cell\_radius} = \left\lceil \frac{R}{r} \right\rceil
-$$
+\[
+\text{cell\_radius}=\left\lceil \frac{R}{r} \right\rceil
+\]
 
 * Practically: binary dilation with a circular structuring element of `cell_radius`.
 
@@ -63,18 +63,18 @@ $$
 * **Neighbors**: 8-connected (N, S, E, W, and diagonals).
 * **Step cost**:
 
-$$
-\text{cost} =
+\[
+\text{cost}=
 \begin{cases}
-\sqrt{2} & \text{if diagonal}\\
-1 & \text{if axial}
+\sqrt{2} & \text{diagonal}\\
+1 & \text{axial}
 \end{cases}
-\;+\;
++
 \begin{cases}
-\text{unknown\_penalty} & \text{if raw cell } = -1 \\
+p_{\text{unk}} & \text{if raw cell}=-1\\
 0 & \text{otherwise}
 \end{cases}
-$$
+\]
 
 * **Heuristic** (octile distance, consistent for 8-connected):
 
@@ -126,7 +126,7 @@ Unwrap angles to avoid jumps.
 
 $$
 \begin{aligned}
-A &= p_{i+1} - p_i,\;\; B = p_{i+2} - p_{i+1},\;\; C = p_{i+2} - p_i \\
+A &= p_{i+1} - p_i,\; B = p_{i+2} - p_{i+1},\; C = p_{i+2} - p_i \\
 \kappa_i &= \frac{2\, (A_x C_y - A_y C_x)}{\|A\|\,\|B\|\,\|C\| + \varepsilon}
 \end{aligned}
 $$
@@ -174,7 +174,7 @@ e_\theta &= \operatorname{wrap}(\theta_r-\theta)
 \end{aligned}
 $$
 
-**Control law** (with feedforward $(v_r,\omega_r)$):
+**Control law** :
 
 $$
 \begin{aligned}
@@ -195,9 +195,9 @@ Near the goal (distance $\le$ goal\_radius), switch to **pose regulation**
 
 $$
 \begin{aligned}
-x^+ &= x + v\cos\theta\, dt \\
-y^+ &= y + v\sin\theta\, dt \\
-\theta^+ &= \operatorname{wrap}(\theta + \omega\, dt)
+x^+ &= x + v\cos\theta\ dt \\
+y^+ &= y + v\sin\theta\ dt \\
+\theta^+ &= \operatorname{wrap}(\theta + \omega\ dt)
 \end{aligned}
 $$
 
@@ -208,8 +208,8 @@ $$
 $$
 F = \frac{\partial f}{\partial x} =
 \begin{bmatrix}
-1 & 0 & -v\sin\theta\,dt\\
-0 & 1 & \;\;v\cos\theta\,dt\\
+1 & 0 & v\sin\theta\dt\\
+0 & 1 & v\cos\theta\dt\\
 0 & 0 & 1
 \end{bmatrix},
 \quad
