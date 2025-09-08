@@ -63,18 +63,18 @@ $$
 * **Neighbors**: 8-connected (N, S, E, W, and diagonals).
 * **Step cost**:
 
-\[
-\text{cost}=
+$$
+\text{cost} =
 \begin{cases}
 \sqrt{2} & \text{diagonal}\\
 1 & \text{axial}
 \end{cases}
 +
 \begin{cases}
-p_{\text{unk}} & \text{if raw cell}=-1\\
+p_{\text{unk}} & \text{if raw cell} = -1\\
 0 & \text{otherwise}
 \end{cases}
-\]
+$$
 
 * **Heuristic** (octile distance, consistent for 8-connected):
 
