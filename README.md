@@ -168,11 +168,12 @@ Define **body-frame errors** to the target pose $(x_r,y_r,\theta_r)$:
 
 $$
 \begin{aligned}
-e_x &= \cos\theta\,(x_r-x) + \sin\theta\,(y_r-y) \\
-e_y &= -\sin\theta\,(x_r-x) + \cos\theta\,(y_r-y) \\
-e_\theta &= \operatorname{wrap}(\theta_r-\theta)
+e_x &= \cos\theta\, (x_r-x) + \sin\theta\, (y_r-y) \\
+e_y &= -\sin\theta\, (x_r-x) + \cos\theta\, (y_r-y) \\
+e_\theta &= \mathrm{wrap}\!\left(\theta_r-\theta\right)
 \end{aligned}
 $$
+
 
 **Control law** :
 
@@ -195,9 +196,9 @@ Near the goal (distance $\le$ goal\_radius), switch to **pose regulation**
 
 $$
 \begin{aligned}
-x^+ &= x + v\cos\theta\ dt \\
-y^+ &= y + v\sin\theta\ dt \\
-\theta^+ &= \operatorname{wrap}(\theta + \omega\ dt)
+x^{+} &= x + v\cos\theta\, dt \\
+y^{+} &= y + v\sin\theta\, dt \\
+\theta^{+} &= \mathrm{wrap}\!\left(\theta + \omega\, dt\right)
 \end{aligned}
 $$
 
