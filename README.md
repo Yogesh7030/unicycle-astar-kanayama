@@ -177,7 +177,7 @@ $$
 
 **Control law**: 
 $$
-with feedforward (v_r,\omega_r)
+\text{with feedforward }(v_r,\omega_r)
 $$
 
 $$
