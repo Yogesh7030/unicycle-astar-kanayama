@@ -207,25 +207,25 @@ $$
 * Jacobians
 
 $$
-F = \frac{\partial f}{\partial x} =
+F=\frac{\partial f}{\partial x}=
 \begin{bmatrix}
-1 & 0 & dt\v\sin\theta\\
-0 & 1 & dt\v\cos\thetadt\\
+1 & 0 & v\sin\theta\, dt \\
+0 & 1 & v\cos\theta\, dt \\
 0 & 0 & 1
 \end{bmatrix},
-\quad
-G = \frac{\partial f}{\partial u} =
+\qquad
+G=\frac{\partial f}{\partial u}=
 \begin{bmatrix}
-dt\cos\theta & 0\\
-dt\sin\theta & 0\\
+\cos\theta\, dt & 0 \\
+\sin\theta\, dt & 0 \\
 0 & dt
-\end{bmatrix}
+\end{bmatrix}.
 $$
 
 * Covariance propagation (control noise $Q_u$ in $(v,\omega)$):
 
 $$
-P^+ = F\,P\,F^\top + G\,Q_u\,G^\top
+P^+ = F\P\F^\top + G\Q_u\G^\top
 $$
 
 ---
