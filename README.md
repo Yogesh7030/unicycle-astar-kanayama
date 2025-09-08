@@ -51,7 +51,7 @@ $$
 * Inflate obstacles by the robot radius $R$ (Minkowski sum). In grid cells:
 
 $$
-\text{cell\_radius} = \left\lceil \frac{R}{r} \right\rceil
+\mathrm{cell\_radius} = \lceil R/r \rceil
 $$
 
 * Practically: binary dilation with a circular structuring element of `cell_radius`.
@@ -81,14 +81,14 @@ p_{\text{unk}} & \text{if raw cell}=-1\\
 $$
 h = (d_x + d_y) + (\sqrt{2}-2)\,\min(d_x,d_y),
 \quad
-d_x = |x-g_x|,\; d_y = |y-g_y|
+d_x = |x-g_x|\; d_y = |y-g_y|
 $$
 
 * **Corner-cutting guard** for diagonal steps $(d_x,d_y)\in\{\pm1\}^2$:
   forbid if either of the axis-adjacent cells is an obstacle:
 
 $$
-\text{blocked if}\;\; \text{occ}(x+d_x,y)=1 \;\;\text{or}\;\; \text{occ}(x,y+d_y)=1
+\text{blocked if}\; \text{occ}(x+d_x,y)=1 \;\text{or}\; \text{occ}(x,y+d_y)=1
 $$
 
 ---
@@ -208,8 +208,8 @@ $$
 $$
 F = \frac{\partial f}{\partial x} =
 \begin{bmatrix}
-1 & 0 & v\sin\thetadt\\
-0 & 1 & v\cos\thetadt\\
+1 & 0 & dt\v\sin\theta\\
+0 & 1 & dt\v\cos\thetadt\\
 0 & 0 & 1
 \end{bmatrix},
 \quad
