@@ -50,7 +50,9 @@ $$
 
 * Inflate obstacles by the robot radius $R$ (Minkowski sum). In grid cells:
 
-st.latex(r"\text{cell\_radius} = \left\lceil \frac{R}{r} \right\rceil")
+$$
+\text{cell\_radius} = \left\lceil \frac{R}{r} \right\rceil
+$$
 
 * Practically: binary dilation with a circular structuring element of `cell_radius`.
 
@@ -206,8 +208,8 @@ $$
 $$
 F = \frac{\partial f}{\partial x} =
 \begin{bmatrix}
-1 & 0 & v\sin\theta\dt\\
-0 & 1 & v\cos\theta\dt\\
+1 & 0 & v\sin\thetadt\\
+0 & 1 & v\cos\thetadt\\
 0 & 0 & 1
 \end{bmatrix},
 \quad
